@@ -21,19 +21,36 @@
 #    include_next "gpio.h" /* Include the platforms gpio.h */
 #endif
 
-// ======== DEPRECATED DEFINES - DO NOT USE ========
-
-#define setPinInput(pin) gpio_set_pin_input(pin)
-#define setPinInputHigh(pin) gpio_set_pin_input_high(pin)
-#define setPinInputLow(pin) gpio_set_pin_input_low(pin)
-#define setPinOutputPushPull(pin) gpio_set_pin_output_push_pull(pin)
-#define setPinOutputOpenDrain(pin) gpio_set_pin_output_open_drain(pin)
-#define setPinOutput(pin) gpio_set_pin_output_push_pull(pin)
-
-#define writePinHigh(pin) gpio_write_pin_high(pin)
-#define writePinLow(pin) gpio_write_pin_low(pin)
-#define writePin(pin, level) gpio_write_pin(pin, level)
-
-#define readPin(pin) gpio_read_pin(pin)
-
-#define togglePin(pin) gpio_toggle_pin(pin)
+#ifndef setPinInput
+#    define setPinInput(pin) gpio_set_pin_input(pin)
+#endif
+#ifndef setPinInputHigh
+#    define setPinInputHigh(pin) gpio_set_pin_input_high(pin)
+#endif
+#ifndef setPinInputLow
+#    define setPinInputLow(pin) gpio_set_pin_input_low(pin)
+#endif
+#ifndef setPinOutput
+#    define setPinOutput(pin) gpio_set_pin_output(pin)
+#endif
+#ifndef setPinOutputPushPull
+#    define setPinOutputPushPull(pin) gpio_set_pin_output_push_pull(pin)
+#endif
+#ifndef setPinOutputOpenDrain
+#    define setPinOutputOpenDrain(pin) gpio_set_pin_output_open_drain(pin)
+#endif
+#ifndef writePinHigh
+#    define writePinHigh(pin) gpio_write_pin_high(pin)
+#endif
+#ifndef writePinLow
+#    define writePinLow(pin) gpio_write_pin_low(pin)
+#endif
+#ifndef writePin
+#    define writePin(pin, level) gpio_write_pin(pin, level)
+#endif
+#ifndef readPin
+#    define readPin(pin) gpio_read_pin(pin)
+#endif
+#ifndef togglePin
+#    define togglePin(pin) gpio_toggle_pin(pin)
+#endif
